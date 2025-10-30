@@ -1,0 +1,53 @@
+services:
+  ansible:
+    image: willhallonline/ansible:2.17-ubuntu-22.04
+    container_name: ansible
+    working_dir: /work
+    volumes:
+      - ./:/work
+    networks:
+      multi_net:
+        aliases:
+          - control
+    depends_on:
+      - app1
+      - app2
+      - db
+    command: bash -lc "sleep infinity"
+  app1:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: app1
+    privileged: true
+    networks:
+      multi_net:
+        aliases:
+          - app1
+  
+  app2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: app2
+    privileged: true
+    networks:
+      multi_net:
+        aliases:
+          - app2
+  
+  db:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: db
+    privileged: true
+    networks:
+      multi_net:
+        aliases:
+          - db
+
+networks:
+  multi_net:
+
+
