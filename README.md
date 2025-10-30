@@ -1,4 +1,4 @@
-# Boletín 6: Introducción a Ansible
+# Boletín 6 - Introducción a Ansible
 
 ## Objetivos
 
@@ -20,7 +20,7 @@ El boletín contiene dos actividades:
 
 Las actividades son independientes. Pero lo recomendable es hacer primero la Actividad 1 para tener una noción básica de Ansible y luego la Actividad 2. 
 
-Para hacer la Actividad 1 respetando las rutas relativas. Se debe hacer lo siguiente:
+Para hacer la Actividad 1 respetando las rutas relativas, se debe hacer lo siguiente:
 ```bash
 cd actividad-1
 code .
@@ -30,3 +30,20 @@ Ir al directorio de la actividad y abrir Vscode sobre ese directorio. Ídem para
 cd actividad-2
 code .
 ```
+
+## Entregable
+
+
+El informe escrito de cada equipo debe presentarse en formato PDF e incluir los elementos listados a continuación: 
+
+* Título y autores. 
+
+* Una breve introducción a Ansible y su importancia en el desarrollo de software. 
+
+* Descripción y explicación detallada de las actividades anteriores. 
+
+* Capturas de pantalla que muestren la realización de las actividades anteriores. 
+
+* Conclusiones y reflexiones sobre la experiencia de trabajar con Ansible. 
+
+* Bibliografía (si se utilizaron recursos externos). 

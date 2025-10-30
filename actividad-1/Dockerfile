@@ -7,11 +7,11 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends openssh-server python3 sudo && \
     rm -rf /var/lib/apt/lists/*
 
-# Crear usuario de Ansible con contraseña
+# Crear usuario de Ansible con contraseña y da permisos de administrador
 RUN useradd -m -s /bin/bash ansible && echo "ansible:ansible" | chpasswd && \
     usermod -aG sudo ansible
 
-# Habilitar autenticación por contraseña (NO claves)
+# Habilitar autenticación por contraseña (para el boletín ok aunque no es recomendable en producción)
 RUN mkdir -p /var/run/sshd && \
     sed -i 's/#PasswordAuthentication yes/PasswordAuthentication yes/' /etc/ssh/sshd_config && \
     sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_config

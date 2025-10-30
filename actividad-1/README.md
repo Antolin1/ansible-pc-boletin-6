@@ -32,7 +32,8 @@ docker compose exec -it <nombre_contenedor_controlador> /bin/bash
 
 4. Ídem, pero a todas las apps
 
-5. Ejecuta el playbook en todos los nodos. ¿Por qué `changed`>0?
+5. Chrony es un servicio que mantiene el reloj del sistema sincronizado con servidores de tiempo NTP para asegurar una hora precisa en todo momento. El playbook instala y activa el servicio de sincronización horaria. 
+Ejecuta el playbook en todos los nodos. ¿Por qué `changed`>0?
 
 6. Ejecuta otra vez el mismo comando que el paso anterior. ¿Por qué `changed`=0?
 
