@@ -9,7 +9,7 @@ En esta actividad se simulará (usando Docker) el escenario en el que tenemos un
 Lee el fichero `compose.yml` así como el `Dockerfile` y haz lo siguiente:
 1. Describe qué se hace en cada uno de los ficheros
 2. Identifica el nodo controlador
-3. Identifica qué tiene que instalarse en cada nodo controlado para que el nodo controlador pueda conectarse
+3. Identifica qué tiene que instalarse en cada nodo controlado para que el nodo controlador pueda conectarse con Ansible
 
 
 ## Ejercicio 2
@@ -36,7 +36,7 @@ docker compose exec -it <nombre_contenedor_controlador> /bin/bash
 
 6. Ejecuta otra vez el mismo comando que el paso anterior. ¿Por qué `changed`=0?
 
-7. Destruye los contenedores con 
+7. Para y destruye los contenedores con 
 ```bash
 docker compose down -v --rmi all
 ```
